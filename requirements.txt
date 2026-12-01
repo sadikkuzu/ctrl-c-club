@@ -34,7 +34,7 @@ pre-commit==4.7.0
 pygments==2.21.0
     # via pytest
 pytest==9.2.0
-python-discovery==1.9.8
+python-discovery==1.9.9
     # via virtualenv
 pyyaml==6.0.4
     # via pre-commit
