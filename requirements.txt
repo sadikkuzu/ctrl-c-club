@@ -8,9 +8,9 @@ charset-normalizer==3.5.3
     # via requests
 colorama==0.4.6 ; sys_platform == 'win32'
     # via pytest
-distlib==0.4.4
+distlib==0.4.5
     # via virtualenv
-filelock==4.4.1
+filelock==4.4.2
     # via
     #   python-discovery
     #   virtualenv
@@ -44,5 +44,5 @@ squiral==0.6.1
     # via ctrl-c-club
 urllib3==2.8.0
     # via requests
-virtualenv==21.17.0
+virtualenv==21.17.2
     # via pre-commit
