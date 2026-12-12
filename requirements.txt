@@ -10,7 +10,7 @@ colorama==0.4.6 ; sys_platform == 'win32'
     # via pytest
 distlib==0.4.5
     # via virtualenv
-filelock==4.5.0
+filelock==4.5.1
     # via
     #   python-discovery
     #   virtualenv
@@ -44,5 +44,5 @@ squiral==0.6.1
     # via ctrl-c-club
 urllib3==2.8.0
     # via requests
-virtualenv==21.17.3
+virtualenv==21.17.4
     # via pre-commit
